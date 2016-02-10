@@ -7,7 +7,7 @@ Like Cakes? If So There are plenty of cakes in this mod!
 ###Red Cake
 
 ###Magenta Cake
-
+<a href='http://postimg.org/image/n9lumsum1/' target='_blank'><img src='http://s28.postimg.org/n9lumsum1/2016_02_10_16_04_52.jpg' border='0' alt="2016 02 10 16 04 52" /></a>
 ###Chocolate Cake
 <a href='http://postimg.org/image/59c3oebzn/' target='_blank'><img src='http://s21.postimg.org/59c3oebzn/2016_02_10_16_03_11.jpg' border='0' alt="2016 02 10 16 03 11" /></a>
 ###Posion Cake
