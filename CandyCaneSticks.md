@@ -1,0 +1,1 @@
+The CandyCaneSticks are used to craft a [CandyRail](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyRail), and [CandyTools](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyTools)
