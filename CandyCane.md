@@ -1,1 +1,1 @@
-The CandyCane is dropped by the [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig), it can the be used to breed the CandyPig and create [CandyCaneSticks](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneSticks).
+The CandyCane is dropped by the [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig), it can the be used to breed the CandyPig and create [CandyCaneSticks](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneSticks). The CandyCane heals 1 Hunger.
