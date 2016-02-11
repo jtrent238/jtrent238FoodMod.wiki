@@ -9,5 +9,5 @@
 * [](link)
 
 #####Mobs
-* [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
 * [CandyCreepers](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCreepers)
+* [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
