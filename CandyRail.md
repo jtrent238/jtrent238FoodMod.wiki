@@ -1,4 +1,4 @@
-A CandyRail is the same as a normal rail with different texture and crafting recipe.
+A CandyRail is the same as a normal rail with different texture and crafting recipe. 
 
 ![](http://s16.postimg.org/cg9m7y3l1/2016_02_11_18_45_14.png)
 
@@ -7,3 +7,5 @@ A CandyRail is the same as a normal rail with different texture and crafting rec
 ![](http://s15.postimg.org/k61lo57zv/2016_02_11_18_45_45.png)
 
 ![](http://s15.postimg.org/v32xcwurf/2016_02_11_18_45_52.png)
+
+The CandyRail can be crafted with 6 [CandySticks](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandySticks), and 1 IronIngot.
