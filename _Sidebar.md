@@ -3,7 +3,7 @@
  * [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
 
 #####Items
-* [CandyCaneSticks](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneSticks)
+* [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
 
 #####Blocks
 * [](link)
