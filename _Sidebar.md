@@ -1,6 +1,7 @@
 #####Food
- * [Cakes](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes)
- * [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
+* [Cakes](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes)
+* [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
+* [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 
 #####Items
 * [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
