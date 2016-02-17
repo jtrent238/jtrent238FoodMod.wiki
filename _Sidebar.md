@@ -12,4 +12,5 @@
 
 #####Mobs
 * [CandyCreepers](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCreepers)
+* [CandyGolem](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyGolem)
 * [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
