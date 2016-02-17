@@ -1,0 +1,1 @@
+ButterCandy is a food that is dropped most CandyMobs, and heals []Hunger.
