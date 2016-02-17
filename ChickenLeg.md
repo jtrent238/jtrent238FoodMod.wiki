@@ -1,4 +1,4 @@
-ChickenLeg can currently ONLY Be obtained from creative.
+ChickenLeg can currently _**ONLY**_ Be obtained from creative.
 
 ![](http://s12.postimg.org/jdm7lhbyl/2016_02_17_18_40_12.png)
 
