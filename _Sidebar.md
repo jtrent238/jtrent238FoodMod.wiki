@@ -1,4 +1,5 @@
 #####Food
+* [ButterCandy](https://github.com/jtrent238/jtrent238FoodMod/wiki/ButterCandy)
 * [Cakes](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes)
 * [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
