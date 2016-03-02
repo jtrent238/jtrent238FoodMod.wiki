@@ -8,6 +8,7 @@
 
 #####Items
 * [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
+* [Knife](https://github.com/jtrent238/jtrent238FoodMod/wiki/Knife)
 
 #####Blocks
 * [CandyCaneRail](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneRail)
