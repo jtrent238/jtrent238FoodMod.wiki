@@ -4,6 +4,7 @@
 * [Cakes](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes)
 * [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
 * [ChickenLeg](https://github.com/jtrent238/jtrent238FoodMod/wiki/ChickenLeg)
+* [Cucumber](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cucumber)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
 
