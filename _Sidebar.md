@@ -7,6 +7,7 @@
 * [Cucumber](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cucumber)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
+* [Pudding](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pudding)
 
 #####Items
 * [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
