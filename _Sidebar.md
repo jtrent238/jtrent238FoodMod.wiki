@@ -22,5 +22,5 @@
 * [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
 
 #####Help
-* [Config File]()
-* [Lang File]()
+* [ConfigFile](https://github.com/jtrent238/jtrent238FoodMod/wiki/ConfigFile)
+* [LangFile](https://github.com/jtrent238/jtrent238FoodMod/wiki/LangFile)
