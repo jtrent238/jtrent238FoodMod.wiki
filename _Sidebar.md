@@ -5,6 +5,7 @@
 * [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
 * [ChickenLeg](https://github.com/jtrent238/jtrent238FoodMod/wiki/ChickenLeg)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
+* [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
 
 #####Items
 * [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
