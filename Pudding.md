@@ -22,7 +22,7 @@ There are several flavors of pudding.
 
 ![](http://s21.postimg.org/amr6e9g47/2016_03_03_17_02_19.png)
 
-#### Current Puddings As of [1.0.0.4](https://github.com/jtrent238/jtrent238FoodMod/tree/1.0.0.4)
+#### Current Puddings As of [1.0.0.4](https://github.com/jtrent238/jtrent238FoodMod/releases/tag/1.0.0.4)
 
 ![](http://s8.postimg.org/y6rczzbt1/2016_03_03_17_03_31.png)
 ##### Language File
