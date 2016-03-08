@@ -1,4 +1,4 @@
-There are lots of apples in this mod. Currently _**ONLY**_ the Potion apples have a crafting recipe.
+There are lots of apples in this mod. Currently _**ONLY**_  apples that have a crafting recipe under the image has one.
 
 ##Diamond Apple
 ![](http://s29.postimg.org/xhn4ws9c7/2016_02_17_18_49_22.png)
