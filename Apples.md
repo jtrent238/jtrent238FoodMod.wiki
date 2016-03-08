@@ -45,6 +45,15 @@ There are lots of apples in this mod. Currently _**ONLY**_ the Potion apples hav
 ##Apple Of Regeneration
 ![](http://s29.postimg.org/xzmvqdoav/2016_02_17_18_50_24.png)
 
+##Apple Of WaterBreathing
+![]()
+
+##Apple Of Leaping
+![]()
+
+##Nyan Apple
+![]()
+
 ###All Apples As Of [1.0.0.3](https://github.com/jtrent238/jtrent238FoodMod/releases/tag/1.0.0.3):
 
 ![](http://puu.sh/nbP6q/ef01be7200.png)
