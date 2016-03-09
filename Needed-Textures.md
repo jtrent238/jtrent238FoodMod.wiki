@@ -1,6 +1,6 @@
 Stuff I Need Textures For:
 
-I Need It Pre Named As Follows
+I Need the textures Pre-Named As Follows
 
 item.[TextureName].name=[ItemName]
 Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/master/src/main/resources/assets/foodmod/lang/en_US.lang)
