@@ -6,5 +6,4 @@ jtrent238's FoodMod Addin So Much Food That you will go insane. It adds in Mutto
 
 
 ###Find this mod on:
-![](http://www.planetminecraft.com/images/layout/planetminecraft_logo.png)
-<a href="http://www.planetminecraft.com/mod/jtrent238s-foodmod-3628813/" title="jtrent238's FoodMod Minecraft Mod"><br /><img src="http://www.planetminecraft.com/files/resource_media/screenshot/1610/687474703a2f2f73382e706f7374696d672e6f72672f793672637a7a62749946575_thumb.jpg" alt="jtrent238's FoodMod" border="0"/><br/>View jtrent238's FoodMod</a>
+<a href="http://www.planetminecraft.com/mod/jtrent238s-foodmod-3628813/" title="jtrent238's FoodMod Minecraft Mod"><br /><img src="http://www.planetminecraft.com/images/layout/planetminecraft_logo.png" alt="jtrent238's FoodMod" border="0"/><center><br/>jtrent238's FoodMod on PMC</a></center>
