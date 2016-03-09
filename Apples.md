@@ -54,6 +54,7 @@ This will be fixed in later update
 ##Candy Apple
 ![](http://s29.postimg.org/vootm7djb/2016_02_17_18_50_11.png)
 
+![](http://puu.sh/nAUI2/7ea4f7534b.png)
 
 ##Apple Of Swiftness
 ![](http://s29.postimg.org/xhrqaiypz/2016_02_17_18_50_14.png)
