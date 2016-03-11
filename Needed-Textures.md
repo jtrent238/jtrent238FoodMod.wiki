@@ -1,10 +1,11 @@
 Stuff I Need Textures For:
 
 I Need the textures Pre-Named As Follows
+**They should be the same name as in [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/master/src/main/resources/assets/foodmod/lang/en_US.lang).
 
 item.[TextureName].name=[ItemName]
 
-Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/master/src/main/resources/assets/foodmod/lang/en_US.lang)
+Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/master/src/main/resources/assets/foodmod/lang/en_US.lang).
 
 
 * Bacon
