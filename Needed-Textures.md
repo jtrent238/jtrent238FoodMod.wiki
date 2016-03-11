@@ -6,6 +6,8 @@ I Need the textures Pre-Named As Follows
 
 item.[TextureName].name=[ItemName]
 
+`item.itemlapizapple.name=Lapis Apple`
+
 Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/master/src/main/resources/assets/foodmod/lang/en_US.lang).
 
 
