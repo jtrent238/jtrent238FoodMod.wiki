@@ -8,6 +8,7 @@
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
 * [Pudding](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pudding)
+* [Venison](https://github.com/jtrent238/jtrent238FoodMod/wiki/Venison)
 
 #####Items
 * [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
