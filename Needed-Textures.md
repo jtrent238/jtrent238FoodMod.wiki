@@ -25,8 +25,6 @@ Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/mas
 * Cheesecake Stuffed Strawberries
 * Blueberry
 * Blackberry
-
-√ FrenchFry
 * LemonPie
 * Asparagus
 * Basil
@@ -70,5 +68,3 @@ Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/mas
 * Jalapeno Peppers
 * Candy Cane Reed
 * Candy Arrow
-
-√ Candy Bow
