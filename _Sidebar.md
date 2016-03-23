@@ -30,3 +30,7 @@
 * [ConfigFile](https://github.com/jtrent238/jtrent238FoodMod/wiki/ConfigFile)
 * [LangFile](https://github.com/jtrent238/jtrent238FoodMod/wiki/LangFile)
 * [WorldCorruption](https://github.com/jtrent238/jtrent238FoodMod/wiki/WorldCorruption)
+
+#####Supporters
+* [Contributors](https://github.com/jtrent238/jtrent238FoodMod/wiki/Contributors)
+* [Donators](https://github.com/jtrent238/jtrent238FoodMod/wiki/Donators)
