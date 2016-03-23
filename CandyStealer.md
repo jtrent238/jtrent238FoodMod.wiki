@@ -1,0 +1,1 @@
+The CandyStealer Drops[], and currently has the AI of a Witch. The CandyStealer spawns in [TheCandyLand](https://github.com/jtrent238/jtrent238FoodMod/wiki/TheCandyLand).
