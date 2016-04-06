@@ -24,6 +24,7 @@
 * [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
 * [CandyStalker](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyStalker)
 * [CandyStealer](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyStealer)
+* [CandyVillager](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyVillager)
 * [GingerBreadMan](https://github.com/jtrent238/jtrent238FoodMod/wiki/GingerBreadMan)
 
 #####Help
