@@ -1,0 +1,1 @@
+The CandyCow drops []. The CandyCow spawns in [TheCandyLand](https://github.com/jtrent238/jtrent238FoodMod/wiki/TheCandyLand).
