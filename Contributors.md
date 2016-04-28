@@ -11,8 +11,8 @@ Click on a Persons Name to See What They Did:
 
 
 ### josephpica
-* Texture For [FrenchFries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
-* Texture For [CandyBow](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyBow)
+* Texture For [French Fries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
+* Texture For [Candy Bow](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyBow)
 
 ### tatapatt
 * Texture For [Apple Of Swiftness](https://github.com/jtrent238/jtrent238FoodMod/wiki/Apples#apple-of-swiftness)
