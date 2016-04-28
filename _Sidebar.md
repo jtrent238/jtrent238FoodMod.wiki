@@ -23,6 +23,7 @@
 * [CandyChicken](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyChicken)
 * [CandyCreepers](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCreepers)
 * [CandyGolem](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyGolem)
+* [CandyHorse](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyHorse)
 * [CandyPig](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyPig)
 * [CandySlime](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandySlime)
 * [CandyStalker](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyStalker)
