@@ -39,5 +39,5 @@ Click on a Persons Name to See What They Did:
 * Texture For [Mayo]()
 * Texture For [Mashed Bananas]()
 * Texture For [Mashed Potatos]()
-* Texture For [RedVelvet Cake]()
+* Texture For [RedVelvet Cake](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes#red-velvet-cake)
 
