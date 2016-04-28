@@ -40,7 +40,4 @@ Click on a Persons Name to See What They Did:
 * Texture For [Mashed Bananas]()
 * Texture For [Mashed Potatos]()
 * Texture For [RedVelvet Cake]()
-* Texture For []()
-* Texture For []()
-* Texture For []()
 
