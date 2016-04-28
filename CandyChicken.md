@@ -1,0 +1,1 @@
+The CandyChicken drops []. The CandyChicken spawns in [TheCandyLand](https://github.com/jtrent238/jtrent238FoodMod/wiki/TheCandyLand).
