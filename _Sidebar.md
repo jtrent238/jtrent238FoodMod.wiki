@@ -21,6 +21,7 @@
 #####Mobs
 * [CandyBat](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyBat)
 * [CandyChicken](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyChicken)
+* [CandyCow](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCow)
 * [CandyCreepers](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCreepers)
 * [CandyGolem](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyGolem)
 * [CandyHorse](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyHorse)
