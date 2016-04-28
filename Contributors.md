@@ -1,7 +1,7 @@
 Click on a Persons Name to See What They Did:
 
 * [josephpica](https://github.com/jtrent238/jtrent238FoodMod/wiki/Contributors#josephpica)
-* [tatapatt]()
+* [tatapatt](https://github.com/jtrent238/jtrent238FoodMod/wiki/Contributors#tatapatt)
 * [Your Name Here]()
 * [Your Name Here]()
 * [Your Name Here]()
