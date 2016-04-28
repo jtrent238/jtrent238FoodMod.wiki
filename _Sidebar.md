@@ -1,22 +1,22 @@
 #####Food
 * [Apples](https://github.com/jtrent238/jtrent238FoodMod/wiki/Apples)
-* [ButterCandy](https://github.com/jtrent238/jtrent238FoodMod/wiki/ButterCandy)
+* [Butter Candy](https://github.com/jtrent238/jtrent238FoodMod/wiki/ButterCandy)
 * [Cakes](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cakes)
-* [CandyCane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
-* [ChickenLeg](https://github.com/jtrent238/jtrent238FoodMod/wiki/ChickenLeg)
+* [Candy Cane](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCane)
+* [Chicken Leg](https://github.com/jtrent238/jtrent238FoodMod/wiki/ChickenLeg)
 * [Cucumber](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cucumber)
-* [FrenchFries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
+* [French Fries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
 * [Pudding](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pudding)
 * [Venison](https://github.com/jtrent238/jtrent238FoodMod/wiki/Venison)
 
 #####Items
-* [CandyCaneStick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
+* [Candy Cane Stick](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneStick)
 * [Knife](https://github.com/jtrent238/jtrent238FoodMod/wiki/Knife)
 
 #####Blocks
-* [CandyCaneRail](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneRail)
+* [Candy Cane Rail](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyCaneRail)
 
 #####Mobs
 * [CandyBat](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyBat)
