@@ -1,0 +1,1 @@
+The CandyBat drops []. The CandyBat spawns in [TheCandyLand](https://github.com/jtrent238/jtrent238FoodMod/wiki/TheCandyLand).
