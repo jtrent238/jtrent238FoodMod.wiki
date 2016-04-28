@@ -1,0 +1,1 @@
+The CandyHorse drops []. The CandyHorse spawns in [TheCandyLand](https://github.com/jtrent238/jtrent238FoodMod/wiki/TheCandyLand).
