@@ -90,6 +90,7 @@ This will be fixed in later update
 
 ##Nyan Apple
 ![](http://s16.postimg.org/lhnytlgo5/2016_03_07_19_35_30.png)
+* Plays the [Nyanmusic](https://github.com/jtrent238/jtrent238FoodMod/wiki/NyanMusic) for a short amount of time.
 
 ![](http://puu.sh/pDtya/4cb141ce36.png)
 
