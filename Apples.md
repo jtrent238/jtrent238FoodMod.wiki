@@ -91,6 +91,8 @@ This will be fixed in later update
 ##Nyan Apple
 ![](http://s16.postimg.org/lhnytlgo5/2016_03_07_19_35_30.png)
 
+![](http://puu.sh/pDtya/4cb141ce36.png)
+
 ###All Apples As Of [1.0.0.5](https://github.com/jtrent238/jtrent238FoodMod/releases/tag/1.0.0.5):
 
 ![](http://puu.sh/nyD0k/23892b4616.png)
