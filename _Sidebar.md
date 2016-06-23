@@ -8,6 +8,7 @@
 * [French Fries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
+* [Nyan Pop Tart] (https://github.com/jtrent238/jtrent238FoodMod/wiki/NyanPopTart)
 * [Pudding](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pudding)
 * [Venison](https://github.com/jtrent238/jtrent238FoodMod/wiki/Venison)
 
@@ -31,6 +32,9 @@
 * [CandyStealer](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyStealer)
 * [CandyVillager](https://github.com/jtrent238/jtrent238FoodMod/wiki/CandyVillager)
 * [GingerBreadMan](https://github.com/jtrent238/jtrent238FoodMod/wiki/GingerBreadMan)
+
+#####Sounds
+* [NyanMusic](https://github.com/jtrent238/jtrent238FoodMod/wiki/NyanMusic)
 
 #####Help
 * [ConfigFile](https://github.com/jtrent238/jtrent238FoodMod/wiki/ConfigFile)
