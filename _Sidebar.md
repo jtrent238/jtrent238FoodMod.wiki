@@ -6,6 +6,7 @@
 * [Chicken Leg](https://github.com/jtrent238/jtrent238FoodMod/wiki/ChickenLeg)
 * [Cotton Candy](https://github.com/jtrent238/jtrent238FoodMod/wiki/CottonCandy)
 * [Cucumber](https://github.com/jtrent238/jtrent238FoodMod/wiki/Cucumber)
+* [Flesh / Cooked Flesh](https://github.com/jtrent238/jtrent238FoodMod/wiki/Flesh)
 * [French Fries](https://github.com/jtrent238/jtrent238FoodMod/wiki/FrenchFries)
 * [Mutton](https://github.com/jtrent238/jtrent238FoodMod/wiki/Mutton)
 * [Pickle](https://github.com/jtrent238/jtrent238FoodMod/wiki/Pickle)
