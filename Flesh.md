@@ -8,3 +8,6 @@ Flesh and Cooked Flesh have no use currently.
 
 ###Cooked Flesh
 ![](http://puu.sh/pEEKP/0e6295d07a.png)
+
+####Smelting
+![](http://puu.sh/pEEP7/f88de1ca56.png)
