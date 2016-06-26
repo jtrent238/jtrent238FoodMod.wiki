@@ -66,5 +66,3 @@ Find That In [en_US.lang](https://github.com/jtrent238/jtrent238FoodMod/blob/mas
 * Bay Leaf
 * Beef Broth
 * Jalapeno Peppers
-* Candy Cane Reed
-* Candy Arrow
