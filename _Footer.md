@@ -1,1 +1,0 @@
-<a href="http://www.freecounterstat.com" title="website counter widget"><img src="http://counter5.01counter.com/private/freecounterstat.php?c=ad7c9fedc32f03169b266111229934df" border="0" title="website counter widget" alt="website counter widget"></a>
